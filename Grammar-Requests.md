@@ -7,9 +7,9 @@ _providing an implementation for it._ If you want to see a particular language
 supported by highlight.js but cannot implement it, the best way to make it
 happen is to get another developer interested in doing so. 
 
-... or add it to the list below.
-
 Here's our [language-guide](https://github.com/highlightjs/highlight.js/blob/master/docs/language-guide.rst#language-definition-guide) for reference.
+
+... or you can add it to the list below.
 
 **Ok, I found a developer or I can do it myself...**
 
