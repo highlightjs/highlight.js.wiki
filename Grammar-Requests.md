@@ -14,11 +14,11 @@ Here's our [language-guide](https://github.com/highlightjs/highlight.js/blob/mas
 **Ok, I found a developer or I can do it myself...**
 
 Currently the Highlight.js repo is closed to new language definitions due to a [lack
-of maintainers](https://github.com/highlightjs/highlight.js/issues/1678) time to review, maintain, and respond to issues. It's recommended that new language definitions be created in their own repositories and we have some examples you can look at:
+of maintainers](https://github.com/highlightjs/highlight.js/issues/1678) time to review, maintain and respond to issues. It's recommended that new language definitions be created in their own repositories and we have some examples you can look at:
 
 - https://github.com/highlightjs/highlightjs-robots-txt
 
-Threr is also an ongoing discussion on this topic and options:
+There is also an ongoing discussion on this topic and options:
 
 https://github.com/highlightjs/highlight.js/issues/2149
 
