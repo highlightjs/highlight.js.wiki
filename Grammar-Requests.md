@@ -23,3 +23,5 @@ There is also an ongoing discussion on this topic and options:
 https://github.com/highlightjs/highlight.js/issues/2149
 
 ## The list
+
+- [Idris](https://github.com/highlightjs/highlight.js/issues/1937)
