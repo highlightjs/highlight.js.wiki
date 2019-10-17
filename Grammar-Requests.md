@@ -34,3 +34,4 @@ https://github.com/highlightjs/highlight.js/issues/2149
 - Gremlin - [Issue](https://github.com/highlightjs/highlight.js/issues/1790)
 - Adga - [Issue](https://github.com/highlightjs/highlight.js/issues/1626)
 - YOPTASCRIPT - [Issue](https://github.com/highlightjs/highlight.js/issues/1655)
+- ANTLR - [Issue](https://github.com/highlightjs/highlight.js/issues/1290)
