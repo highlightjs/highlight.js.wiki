@@ -33,3 +33,4 @@ https://github.com/highlightjs/highlight.js/issues/2149
 - PureScript - [Issue](https://github.com/highlightjs/highlight.js/issues/1739)
 - Gremlin - [Issue](https://github.com/highlightjs/highlight.js/issues/1790)
 - Adga - [Issue](https://github.com/highlightjs/highlight.js/issues/1626)
+- YOPTASCRIPT - [Issue](https://github.com/highlightjs/highlight.js/issues/1655)
