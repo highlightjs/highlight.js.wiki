@@ -37,3 +37,4 @@ https://github.com/highlightjs/highlight.js/issues/2149
 - ANTLR - [Issue](https://github.com/highlightjs/highlight.js/issues/1290)
 - Regular Expressios - [Issue](https://github.com/highlightjs/highlight.js/issues/1633)
 - TypoScript and FLUID - [Issue](https://github.com/highlightjs/highlight.js/issues/2030)
+- Python log file - [Issue](https://github.com/highlightjs/highlight.js/issues/1402)
