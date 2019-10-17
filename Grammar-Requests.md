@@ -27,3 +27,4 @@ https://github.com/highlightjs/highlight.js/issues/2149
 - [Idris](https://www.idris-lang.org/) - [Original Issue](https://github.com/highlightjs/highlight.js/issues/1937)
 - Windows/DOS Batch file - [Original issue](https://github.com/highlightjs/highlight.js/issues/1801)
 - RPM Spec - [Issue](https://github.com/highlightjs/highlight.js/issues/1840)
+- [Panda](http://panda.siamak.work/) - [Issue](https://github.com/highlightjs/highlight.js/issues/1485)
