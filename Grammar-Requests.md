@@ -32,3 +32,4 @@ https://github.com/highlightjs/highlight.js/issues/2149
 - Eiffel - [Issue](https://github.com/highlightjs/highlight.js/issues/2128)
 - PureScript - [Issue](https://github.com/highlightjs/highlight.js/issues/1739)
 - Gremlin - [Issue](https://github.com/highlightjs/highlight.js/issues/1790)
+- Adga - [Issue](https://github.com/highlightjs/highlight.js/issues/1626)
