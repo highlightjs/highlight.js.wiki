@@ -35,3 +35,4 @@ https://github.com/highlightjs/highlight.js/issues/2149
 - Adga - [Issue](https://github.com/highlightjs/highlight.js/issues/1626)
 - YOPTASCRIPT - [Issue](https://github.com/highlightjs/highlight.js/issues/1655)
 - ANTLR - [Issue](https://github.com/highlightjs/highlight.js/issues/1290)
+- Regular Expressios - [Issue](https://github.com/highlightjs/highlight.js/issues/1633)
