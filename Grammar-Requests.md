@@ -24,4 +24,4 @@ https://github.com/highlightjs/highlight.js/issues/2149
 
 ## The list
 
-- [Idris](https://www.idris-lang.org/) - https://github.com/highlightjs/highlight.js/issues/1937
+- [Idris](https://www.idris-lang.org/) - [Original Issue](https://github.com/highlightjs/highlight.js/issues/1937)
