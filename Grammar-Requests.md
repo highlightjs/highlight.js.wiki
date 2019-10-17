@@ -29,3 +29,4 @@ https://github.com/highlightjs/highlight.js/issues/2149
 - RPM Spec - [Issue](https://github.com/highlightjs/highlight.js/issues/1840)
 - [Panda](http://panda.siamak.work/) - [Issue](https://github.com/highlightjs/highlight.js/issues/1485)
 - Perl 6 - [Issue](https://github.com/highlightjs/highlight.js/issues/1674)
+- Eiffel - [Issue](https://github.com/highlightjs/highlight.js/issues/2128)
