@@ -28,7 +28,7 @@ https://github.com/highlightjs/highlight.js/issues/2149
 - Windows/DOS Batch file - [Original issue](https://github.com/highlightjs/highlight.js/issues/1801)
 - RPM Spec - [Issue](https://github.com/highlightjs/highlight.js/issues/1840)
 - [Panda](http://panda.siamak.work/) - [Issue](https://github.com/highlightjs/highlight.js/issues/1485)
-- Perl 6 - [Issue](https://github.com/highlightjs/highlight.js/issues/1674)
+- [Raku](https://raku.org/) - [Issue](https://github.com/highlightjs/highlight.js/issues/1674)
 - Eiffel - [Issue](https://github.com/highlightjs/highlight.js/issues/2128)
 - PureScript - [Issue](https://github.com/highlightjs/highlight.js/issues/1739)
 - Gremlin - [Issue](https://github.com/highlightjs/highlight.js/issues/1790)
