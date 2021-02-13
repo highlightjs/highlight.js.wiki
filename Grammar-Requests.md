@@ -36,6 +36,7 @@ https://github.com/highlightjs/highlight.js/issues/2149
 - YOPTASCRIPT - [Issue](https://github.com/highlightjs/highlight.js/issues/1655)
 - ANTLR - [Issue](https://github.com/highlightjs/highlight.js/issues/1290)
 - Regular Expressios - [Issue](https://github.com/highlightjs/highlight.js/issues/1633)
+- TTCN-3 - [Issue](https://github.com/highlightjs/highlight.js/issues/2999)
 - TypoScript and FLUID - [Issue](https://github.com/highlightjs/highlight.js/issues/2030)
 - Python log file - [Issue](https://github.com/highlightjs/highlight.js/issues/1402)
 - [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry#.REG_files) - [Issue](https://github.com/highlightjs/highlight.js/issues/2482)
