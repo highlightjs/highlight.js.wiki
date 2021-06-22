@@ -2,4 +2,13 @@
 
 If you have written a useful plugin for Highlight.js, please feel free to add it to the list below.  If you're thinking about it, please have a look at our [plugin API](https://highlightjs.readthedocs.io/en/latest/plugin-api.html).  We're also happy to answer questions on [our Discord](https://discord.gg/M24EbU7ja9) if you need help.
 
+### Plugins
+
 - Add your plugin here. :-)
+
+### Library Functionality was removed with version 11
+
+- Former `useBR` functionality https://github.com/highlightjs/highlight.js/issues/2559 (not maintained)
+- Former `tabReplace` functionality https://github.com/highlightjs/highlight.js/issues/2874 (not maintained)
+- Former HTML merging functionality https://github.com/highlightjs/highlight.js/issues/2889 (not maintained, currently broken)
+
