@@ -6,7 +6,7 @@ If you have written a useful plugin for Highlight.js, please feel free to add it
 
 - Add your plugin here. :-)
 
-### Version 10 legacy plugins
+### Legacy Plugins
 
 The following functionality was removed from the core library with the version 11 releases, but can be added back via plugins (though there are often better ways - see the upgrade notes).
 
