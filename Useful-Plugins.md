@@ -4,6 +4,7 @@ If you have written a useful plugin for Highlight.js, please feel free to add it
 
 ### Plugins
 
+- [LineifyPlugin](https://github.com/hallvard/highlightjs-lineify): restructures the output of highlightjs to `span` elements corresponding to lines, to simplify highlighting lines and adding line numbers
 - Add your plugin here. :-)
 
 ### Legacy Plugins
