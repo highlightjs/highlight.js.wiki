@@ -8,7 +8,7 @@ If you have written a useful plugin for Highlight.js, please feel free to add it
 
 ### Legacy Plugins
 
-The following functionality was removed from the core library with the version 11 releases, but can be added back via plugins (though there are often better ways - see the upgrade notes).
+Some functionality has been removed from the core library with the newest releases but can be added back via plugins.  There are often better ways than using plugins though, see the [version 11 upgrade notes](https://github.com/highlightjs/highlight.js/blob/main/VERSION_11_UPGRADE.md).
 
 - Former `useBR` functionality https://github.com/highlightjs/highlight.js/issues/2559 (not maintained)
 - Former `tabReplace` functionality https://github.com/highlightjs/highlight.js/issues/2874 (not maintained)
