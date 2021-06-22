@@ -4,9 +4,9 @@ If you have written a useful plugin for Highlight.js, please feel free to add it
 
 ### Plugins
 
-- [LineifyPlugin](https://github.com/hallvard/highlightjs-lineify): Restructures the output of highlightjs to elements corresponding to lines,  to simplify line-oriented code listings. Highlighting lines and and adding line numbers can be achieved by setting attributes on the parent (code) element.
-- [Line Number Plugin](https://github.com/taufik-nurrohman/highlight.ln.js): Add line number feature to highlightjs.
-- Add your plugin here. :-)
+- [LineifyPlugin](https://github.com/hallvard/highlightjs-lineify): Restructures the output of Highlight.js to elements corresponding to lines,  to simplify line-oriented code listings. Highlighting lines and adding line numbers can be achieved by setting attributes on the parent (code) element.
+- [Line Number Plugin](https://github.com/taufik-nurrohman/highlight.ln.js): Add line number feature to Highlight.js.
+- Add your plugin here... 😀
 
 ### Legacy Plugins
 
