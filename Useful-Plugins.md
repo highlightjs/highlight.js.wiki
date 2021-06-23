@@ -6,6 +6,7 @@ If you have written a useful plugin for Highlight.js, please feel free to add it
 
 - [LineifyPlugin](https://github.com/hallvard/highlightjs-lineify): Restructures the output of Highlight.js to elements corresponding to lines,  to simplify line-oriented code listings. Highlighting lines and adding line numbers can be achieved by setting attributes on the parent (code) element.
 - [Line Number Plugin](https://github.com/taufik-nurrohman/highlight.ln.js): Add line number feature to Highlight.js.
+- [Language Autoloader Plugin](https://github.com/taufik-nurrohman/highlight.jit.js): JIT (Just in Time) plugin for Highlight.js to load language files automatically via CDN, efficiently.
 - Add your plugin here... 😀
 
 ### Legacy Plugins
