@@ -6,7 +6,7 @@ This is the landing page linked to from our libraries built in warning regarding
 
 ### Unescaped HTML
 
-This warning indicates that a code block on your page contains unescaped HTML (such as the `h1` tags in the example below):
+This warning indicates that a code block on your page contains unescaped HTML:
 
 ```html
 <pre><code class="language-html">
@@ -14,7 +14,9 @@ This warning indicates that a code block on your page contains unescaped HTML (s
 </code></pre>
 ```
 
-**This is not correct.**  Actual HTML code (that you're trying to highlight) inside code blocks should be properly escaped:
+See the `h1` tags above.  **This is not correct.**  
+
+Actual HTML code (that you're trying to highlight) inside code blocks should be properly escaped:
 
 ```html
 <pre><code class="lang-html">
