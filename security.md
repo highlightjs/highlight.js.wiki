@@ -41,8 +41,8 @@ Unescaped HTML can lead to security vulnerabilities in the form of XSS attacks. 
 
 Yes, our [documentation](https://highlightjs.readthedocs.io/en/latest/api.html#configure) explains how - but this is not something most users should need.  
 
-### What if I really, really want to mix HTML with my highlighted code?
+### What if I really, really want to mix real HTML with my highlighted code?
 
-_We don't and won't support that in Core._  This type of support could be added via a plugin.  If someone is willing to bring the [old HTML merge plugin](https://github.com/highlightjs/highlight.js/issues/2889) up-to-date and maintain and support it, they are free to do so.
+_We won't support this in Core._  This type of support could easily be added via a plugin.  If someone is willing to bring the [old HTML merge plugin](https://github.com/highlightjs/highlight.js/issues/2889) up-to-date and maintain and support it, they are free to do so.
 
 
