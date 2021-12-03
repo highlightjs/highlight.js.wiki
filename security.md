@@ -1,4 +1,4 @@
-# "One of your code blocks includes unescaped HTML" (aka, XSS Attacks)
+# "One of your code blocks includes unescaped HTML" (XSS attack vector)
 
 This is the landing page Highlight.js links to when it detects a potential XSS attack vector. In your web console you'll see:
 
