@@ -1,8 +1,16 @@
-# Highlight.js and XSS Attacks
+# "One of your code blocks includes unescaped HTML" (aka, XSS Attacks)
 
-This is the landing page linked to from our libraries built in warning regarding potential XSS vulnerabilities:
+This is the landing page Highlight.js links to when it detects a potential XSS attack vector. In your web console you'll see:
 
-> One of your code blocks includes unescaped HTML. This is a potentially serious security risk.
+<blockquote>
+
+One of your code blocks includes unescaped HTML. This is a potentially serious security risk.
+
+https://github.com/highlightjs/highlight.js/wiki/security
+
+[&lt;HTML element in question&gt;]
+
+</blockquote>
 
 ### Unescaped HTML
 
