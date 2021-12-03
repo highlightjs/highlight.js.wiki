@@ -8,7 +8,7 @@ This is the landing page linked to from our libraries built in warning regarding
 
 This warning indicates that a code block on your page contains unescaped HTML (such as the `h1` tags in the example below):
 
-```
+```html
 <pre><code class="language-html">
   <h1>This is a header</h1>
 </code></pre>
@@ -16,7 +16,7 @@ This warning indicates that a code block on your page contains unescaped HTML (s
 
 **This is not correct.**  Actual HTML code (that you're trying to highlight) inside code blocks should be properly escaped:
 
-```
+```html
 <pre><code class="lang-html">
   &lt;h1&gt;This is a header&lt;/h1&gt;
 </code></pre>
