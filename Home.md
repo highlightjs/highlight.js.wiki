@@ -6,4 +6,4 @@ Interesting places to see on our wiki:
 
 - [Grammar Requests](Grammar-Requests)
 - [Useful Plugins](Useful-Plugins)
-- [One of your code blocks includes unescaped HTML](security)
+- ["One of your code blocks includes unescaped HTML"](security)
