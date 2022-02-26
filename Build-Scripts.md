@@ -1,6 +1,6 @@
-updatehljs.py, main script handling the github web hook
+`updatehljs.py`, main script handling the github web hook
 
-```python
+``` python
 import os
 import traceback
 import subprocess
@@ -116,9 +116,9 @@ class Command(BaseCommand):
             update.save()
 ```
 
-publishtest.py, builds docs and demo, called from updatehljs.py
+`publishtest.py`, builds docs and demo, called from `updatehljs.py`
 
-```python
+``` python
 # -*- coding: utf-8 -*-
 import os
 import shutil
