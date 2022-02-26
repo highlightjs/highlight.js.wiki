@@ -7,3 +7,4 @@ Interesting places to see on our wiki:
 - [Grammar Requests](Grammar-Requests)
 - [Useful Plugins](Useful-Plugins)
 - ["One of your code blocks includes unescaped HTML"](security)
+- [Adding keywords to a language at runtime](Adding-keywords-to-a-language-at-runtime)
