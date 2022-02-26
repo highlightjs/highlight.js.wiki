@@ -19,7 +19,8 @@ The following example is based on adding keywords to the `bash` language.
 
 ### Step One
 First, take a look on how the keywords structure is created in `highlight.js/lib/languages/bash.js`.
-```
+
+``` js
   return {
     name: 'Bash',
     aliases: ['sh'],
@@ -46,14 +47,15 @@ In the example shown below, we have defined the sub-scope `built_in` for the loc
 
 Post the last register entry where you load the library and define the languages used, as example:
 
-```
+``` js
 var hljs = (window.hljs = require('highlight.js/lib/core'))
- ...
+// ...
 hljs.registerLanguage('yaml', require('highlight.js/lib/languages/yaml'))
 ```
+
 Add: (example keywords used)
 
-```
+``` js
 const kwds = ['apt', 'apt-get', 'pecl', 'systemctl', 'service', 'sudo', 'wget', 'tar', 'mysql', 'php', 'grep'];
 
 var built_in = hljs.getLanguage('bash').keywords.built_in;
