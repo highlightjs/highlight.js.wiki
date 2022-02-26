@@ -9,8 +9,8 @@ Here is a brief guide for the _rare_ case this is needed.
 
 ## Use Cases
 
-* Commands which are provided by an app you install eg in your Linux system like Apache. Here you get the a2xxx commands. These commands are not part of the shell environment, but when you document scripts using the application commands, you may want that these get highlighted too.
-* Adding keywords to language like mathematica can be another reason if you want to highlight particular expressions manually.
+* Commands which are provided by an application you install eg in your Linux system like PHP. Here you get the `phpenmod` and `phpdismod` commands. These commands are not part of the shell environment, but when you document scripts using the application commands, you may want that these get highlighted too.
+* Adding keywords to a language like mathematica can be another reason, if you want to highlight additional expressions manually.
 * When you have programmed an own application which you can access in your shell and where you want to show the new command(s) in examples. Highlighting the new commands can improve reading the examples.
 
 ## How To
