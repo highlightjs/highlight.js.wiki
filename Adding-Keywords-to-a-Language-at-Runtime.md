@@ -5,7 +5,7 @@ Here is a brief guide for the _rare_ case this is needed.
 ## Caveats
 
 * If a language keyword is missing, you should first create an issue or Pull Request to inform the maintainers of `highligh.js` about this case. By following this procedure, missing keywords can be implemented for regular use.
-* Many languages have multiple keywords definitions (inside sub-scopes) or use modes to highlight keywords instead of keywords. Means, there is no true _universal_ way to do this. You have to be very careful in proceeding.
+* Some languages have multiple keywords definitions (inside sub-modes) or even use modes to highlight keywords instead of `keywords`. There is no true _universal_ way to do this.  This works best for simpler grammars with a single top-level `keywords` section, etc. `bash` is one such grammar.
 
 ## Use Cases
 
@@ -18,6 +18,7 @@ Here is a brief guide for the _rare_ case this is needed.
 The following example is based on adding keywords to the `bash` language.
 
 ### Step One
+
 First, take a look on how the keywords structure is created in `highlight.js/lib/languages/bash.js`.
 
 ``` js
@@ -39,11 +40,11 @@ First, take a look on how the keywords structure is created in `highlight.js/lib
       ]
     },
 ```
-As you can see, the `keywords` structure has different sub-scopes like `keyword`, `literal` and `built_in` which can be accessed for adding your own keywords to be highlighted. Note that each sub-scope will render keywords differently, based on the css defined.
+As you can see, the `keywords` structure has different scopes for different types of keywords: `keyword`, `literal`, `built_in`, etc. Each scope will render the different keywords differently, depending on the theme used.
 
 ### Step Two
 
-In the example shown below, we have defined the sub-scope `built_in` for the location of the keywords to be added.
+In the example shown below, we are adding keywords to the `built_in` scope.
 
 Post the last register entry where you load the library and define the languages used, as example:
 
@@ -53,13 +54,14 @@ var hljs = (window.hljs = require('highlight.js/lib/core'))
 hljs.registerLanguage('yaml', require('highlight.js/lib/languages/yaml'))
 ```
 
-Add: (example keywords used)
+Add the following: (example keywords used)
 
 ``` js
-const kwds = ['apt', 'apt-get', 'pecl', 'systemctl', 'service', 'sudo', 'wget', 'tar', 'mysql', 'php', 'grep'];
+const CUSTOM_KEYWORDS = [
+  'apt', 'apt-get', 'pecl', 'systemctl', 'service', 'sudo', 'wget', 'tar', 'mysql', 'php', 'grep'];
 
-var built_in = hljs.getLanguage('bash').keywords.built_in;
-hljs.getLanguage('bash').keywords.built_in = [...new Set([...built_in ,...kwds])];
+hljs.getLanguage('bash').keywords.built_in.push(...CUSTOM_KEYWORDS);
 ```
 
-Note the way how the array is built, as it will deduplicate newly added keys. This is beneficial if in a future release of highlight.js the same keys are added.
+This adds the specified custom keywords to the `built_in` list of keywords.
+
