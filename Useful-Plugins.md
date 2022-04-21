@@ -16,5 +16,5 @@ Some functionality has been removed from the core library with the newest releas
 
 - Former `useBR` functionality [#2259](https://github.com/highlightjs/highlight.js/issues/2559) (not maintained)
 - Former `tabReplace` functionality [#2874](https://github.com/highlightjs/highlight.js/issues/2874) (not maintained)
-- Former HTML merging functionality [#2889](https://github.com/highlightjs/highlight.js/issues/2889) (not maintained, currently broken)
+- Former HTML merging functionality [#2889](https://github.com/highlightjs/highlight.js/issues/2889) (not maintained)
 
