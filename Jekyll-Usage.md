@@ -18,3 +18,4 @@ kramdown:
 #  input: GFM # 输入格式，可以是 GFM（GitHub Flavored Markdown）或 Kramdown
 #  hard_wrap: true # 是否自动插入换行符
 ```
+_And thanks @joshgoebel_
